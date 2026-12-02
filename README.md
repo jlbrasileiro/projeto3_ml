@@ -205,7 +205,7 @@ Mais detalhes em `model_card.md`.
  
 ## Vídeo
  
-[link para o vídeo de 5 minutos]
+https://youtu.be/u46by56n3oM
  
 ## Autores
  
